@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+
+  <title>Calificá tu experiencia · 307Techos</title>
+  <meta name="description" content="Contanos cómo fue tu experiencia con 307Techos. Tu opinión nos ayuda a mejorar nuestro servicio.">
+
+  <!-- Vista previa al compartir por WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="307Techos">
+  <meta property="og:title" content="Calificá tu experiencia en 307Techos">
+  <meta property="og:description" content="Tu opinión nos ayuda a mejorar. Elegí una calificación de 1 a 5 estrellas.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Calificá tu experiencia en 307Techos">
+  <meta name="twitter:description" content="Tu opinión nos ayuda a mejorar. Elegí una calificación de 1 a 5 estrellas.">
+  <!--
+    Para que WhatsApp muestre también una imagen en la vista previa, subí una
+    imagen (ideal 1200 × 630 px) y agregá acá su URL ABSOLUTA, por ejemplo:
+    <meta property="og:image" content="https://tudominio.com/og-image.png">
+  -->
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/logo.png" type="image/png" sizes="40x40">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <article class="review-card" id="reviewCard" aria-labelledby="businessName">
+
+      <!-- Encabezado estilo Google -->
+      <header class="card-header">
+        <div class="card-header__google">
+          <svg class="google-g" viewBox="0 0 48 48" role="img" aria-label="Google" focusable="false">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+          <span class="card-header__title">Reseñas de Google</span>
+        </div>
+
+        <span class="card-header__maps" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+          </svg>
+          Maps
+        </span>
+      </header>
+
+      <!-- Ficha del negocio -->
+      <section class="business" aria-labelledby="businessName">
+        <div class="business__avatar" id="businessAvatar">
+          <span class="business__monogram" aria-hidden="true">307</span>
+          <img
+            class="business__logo"
+            id="businessLogo"
+            alt="Logo de 307Techos"
+            width="44"
+            height="44"
+            decoding="async"
+          >
+        </div>
+        <div class="business__info">
+          <h1 class="business__name" id="businessName">307Techos</h1>
+          <p class="business__subtitle" id="businessSubtitle">Tapizados de techos Peugeot 307</p>
+        </div>
+      </section>
+
+      <noscript>
+        <p class="noscript">Activá JavaScript para poder calificar tu experiencia.</p>
+      </noscript>
+
+      <div class="card-body">
+
+        <!-- Paso de calificación + formulario -->
+        <section class="rating-view" id="ratingView" aria-labelledby="ratingQuestion">
+
+          <h2 class="rating__question" id="ratingQuestion">¿Cómo fue tu experiencia con nosotros?</h2>
+          <p class="rating__hint">Elegí de 1 a 5 estrellas</p>
+
+          <div class="stars" id="stars" role="group" aria-label="Calificación de 1 a 5 estrellas">
+            <button class="star" type="button" data-value="1" aria-label="1 estrella: Muy mala" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27Z"/>
+              </svg>
+            </button>
+            <button class="star" type="button" data-value="2" aria-label="2 estrellas: Mala" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27Z"/>
+              </svg>
+            </button>
+            <button class="star" type="button" data-value="3" aria-label="3 estrellas: Regular" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27Z"/>
+              </svg>
+            </button>
+            <button class="star" type="button" data-value="4" aria-label="4 estrellas: Muy buena" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27Z"/>
+              </svg>
+            </button>
+            <button class="star" type="button" data-value="5" aria-label="5 estrellas: Excelente" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27Z"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="rating__caption" id="ratingCaption">
+            <span id="ratingLabel">Tocá una estrella para calificar</span>
+          </div>
+          <span class="sr-only" id="ratingAnnouncement" aria-live="polite"></span>
+
+          <!-- Estado de redirección (4 y 5 estrellas) -->
+          <div class="redirect-status" id="redirectStatus" hidden aria-live="polite">
+            <div class="redirect-status__row">
+              <span class="spinner" aria-hidden="true"></span>
+              <span>Redirigiendo a Google...</span>
+            </div>
+            <a
+              class="redirect-status__fallback"
+              id="manualLink"
+              href="https://share.google/UDDwf7YzOPkiL25GH"
+              rel="noreferrer"
+              referrerpolicy="no-referrer"
+            >Tocá acá si no se abre automáticamente</a>
+          </div>
+
+          <!-- Formulario para 1, 2 o 3 estrellas -->
+          <div class="form-collapse" id="formCollapse" inert aria-hidden="true">
+            <div class="form-collapse__inner">
+              <form class="feedback-form" id="feedbackForm" novalidate>
+                <!-- Honeypot anti-bots (invisible para usuarios reales) -->
+                <input
+                  type="text"
+                  id="website"
+                  name="_honey"
+                  tabindex="-1"
+                  autocomplete="off"
+                  aria-hidden="true"
+                  hidden
+                >
+                <div class="form-intro">
+                  <h3 class="form-intro__title" id="formTitle" tabindex="-1">Contanos qué pasó</h3>
+                  <p class="form-intro__text">Dejanos un comentario sobre tu experiencia para que podamos mejorarlo.</p>
+                </div>
+
+                <div class="field">
+                  <input
+                    class="field__control"
+                    id="contactName"
+                    name="contactName"
+                    type="text"
+                    placeholder=" "
+                    autocomplete="name"
+                    maxlength="80"
+                    enterkeyhint="next"
+                  >
+                  <label class="field__label" for="contactName">Tu nombre o teléfono (opcional)</label>
+                </div>
+
+                <div class="field field--textarea" id="commentField">
+                  <textarea
+                    class="field__control"
+                    id="comment"
+                    name="comment"
+                    rows="4"
+                    placeholder="Compartí detalles de tu experiencia..."
+                    maxlength="1200"
+                    aria-required="true"
+                    aria-invalid="false"
+                    aria-describedby="commentError"
+                    required
+                  ></textarea>
+                  <label class="field__label" for="comment">Tu comentario</label>
+                  <p class="field__error" id="commentError" role="alert" hidden></p>
+                </div>
+
+                <p class="form-error" id="formError" role="alert" hidden>
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M11 15h2v2h-2zm0-8h2v6h-2zm1-5C6.47 2 2 6.48 2 12s4.47 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                  </svg>
+                  <span id="formErrorText">No pudimos enviar tu opinión. Revisá tu conexión e intentá de nuevo.</span>
+                </p>
+
+                <button class="button button--primary" id="submitButton" type="submit">
+                  <span class="button__spinner" aria-hidden="true"></span>
+                  <span class="button__text">Enviar opinión</span>
+                  <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/>
+                  </svg>
+                </button>
+
+                <p class="form-privacy">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm9 14H6V10h12v10zm-6-3c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"/>
+                  </svg>
+                  <span>Tu comentario es privado y no se publica en Google.</span>
+                </p>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- Confirmación -->
+        <section class="thanks-view" id="thanksView" hidden aria-labelledby="thanksTitle">
+          <div class="thanks-view__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+            </svg>
+          </div>
+          <h2 class="thanks-view__title" id="thanksTitle" tabindex="-1">¡Gracias por tu comentario!</h2>
+          <p class="thanks-view__text">Recibimos tu opinión y la vamos a tener en cuenta para seguir mejorando nuestra atención.</p>
+        </section>
+      </div>
+
+      <footer class="card-footer">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+        </svg>
+        <p>Tu opinión nos ayuda a mejorar nuestro servicio.</p>
+      </footer>
+    </article>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
