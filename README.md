@@ -26,7 +26,7 @@ const CONFIG = Object.freeze({
   businessName: '307Techos',
   businessSubtitle: 'Tapizados de techos Peugeot 307',
   businessLogoUrl: 'data:image/png;base64,...',
-  googleReviewUrl: 'https://share.google/UDDwf7YzOPkiL25GH',
+  googleReviewUrl: 'https://g.page/r/Cc1Pn6wsmkT9EBM/review',
   formSubmitToken: '197c9f7177432d92a616b7c90af2da8b',
   redirectDelayMs: 180
 });
